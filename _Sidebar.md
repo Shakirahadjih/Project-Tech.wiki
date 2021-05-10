@@ -19,7 +19,7 @@
 
 * [Frontend Progressive Enhancement](https://github.com/Shakirahadjih/Project-Tech/wiki/Frontend-Progressive-Enhancement)
 * [Context](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Context)
-* [Context](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Context)
+* [Scope](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Scope)
 
 ## Server-side
 
