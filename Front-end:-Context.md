@@ -1,23 +1,15 @@
-# JS concept of Scope
+# JS concept of Context
 
-Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je programma. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code bepaalt of deze toegankelijk zijn voor javascript. Dat is positief, anders zou onze code vervuilt worden met variabelen.
-
-De meest voorkomende variabel is _function-scoped._ 
-
-// Initialize a global variable
-var species = "human";
-
-function transform() {
-  // Initialize a local, function-scoped variable
-  var species = "werewolf";
-  console.log(species);
-}
-
-// Log the global and local variable
-console.log(species);
-transform();
-console.log(species);
+Context is de waarde van het `this` keyword. Dit woord verwijst naar de code waar het op dat moment naar verwijst. 
 
 
-Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
 
+> De waarde van `this` ligt aan het object waar de function runt. Daarom heeft het woord verschillende waardes afhankelijk waar het woord in gebruik is.
+
+### Wat is het verschil tussen Scope en Context?
+
+### Bronnen
+
+What is the difference between scope and context in JavaScript. (2021, February 10). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+
+Gupta, D. (2019, December 26). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Medium. https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
