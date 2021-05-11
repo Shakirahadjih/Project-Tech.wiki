@@ -9,7 +9,7 @@ De twee soorten scope zijn:
 
 ### Global 
 
-Je begint met het creëren van een globale variabel. Dit is dus een variabele buiten een function. Deze globaal scope is te bereiken voor alle scripts en functions. 
+Je begint met het creëren van een globale variabel. Dit is dus een variabele buiten een function. Deze globale scope is te bereiken voor alle scripts en functions. 
 
     var carName = "Volvo";
     function myFunction() {
@@ -32,7 +32,7 @@ Variables declared within a JavaScript function, become LOCAL to the function. V
 
 ### Function scope
 
-Het voorbeeld hierboven is _function-scoped_, dit is de meest voorkomende variabel
+ dit is de meest voorkomende variabel
 
 ### Module scope
 
