@@ -4,6 +4,9 @@ Context is de waarde van het `this` keyword. Dit woord verwijst naar de code waa
 
 > De waarde van `this` ligt aan het object waar de function runt. Daarom heeft het woord verschillende waardes afhankelijk waar het woord in gebruik is.
 
+objecten/wis
+closures> inner en outer functions
+
 ### Wat is het verschil tussen Scope en Context?
 
 "The answer is short and simple: Scope pertains to the visibility of variables, and context refers to the object to which a function belongs."
