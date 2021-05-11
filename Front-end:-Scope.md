@@ -2,7 +2,17 @@
 
 Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je programma. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code bepaalt of deze toegankelijk zijn voor javascript. Dat is positief, anders zou onze code vervuilt worden met variabelen.
 
-De meest voorkomende variabel is _function-scoped._ 
+De twee soorten scope zijn:
+
+* _Global variables_ waarvan de waarde buiten een blok is aangegeven
+* _Local variables_ waarvan de waarde binnen een blok is aangegeven
+
+### Global 
+
+Je begint met het creëren van een globale variabel
+
+    // Initialize a global variable
+    var creature = "wolf";
 
     // Initialize a global variable
     var species = "human";
@@ -18,6 +28,14 @@ De meest voorkomende variabel is _function-scoped._
     transform();
     console.log(species);
 
+    _Output_
+    human
+    werewolf
+    human
+
+Het voorbeeld hierboven is _function-scoped_, dit is de meest voorkomende variabel
+
+## Local
 
 ### Bronnen
 
