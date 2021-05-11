@@ -21,4 +21,6 @@ Verdeel in lagen
 
 ![](https://aaronwhitman.com/wp-content/uploads/2010/02/layers_of_a_progressively_enhanced_website.001.001.png)
 
+## Bronnen
+
 Dywer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
