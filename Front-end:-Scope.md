@@ -9,7 +9,14 @@ De twee soorten scope zijn:
 
 ### Global 
 
-Je begint met het creëren van een globale variabel.
+Je begint met het creëren van een globale variabel. Dit is dus een variabele buiten een function. Deze globaal scope is te bereiken voor alle scripts en functions. 
+
+    var carName = "Volvo";
+    function myFunction() {
+
+      // code here can also use carName 
+
+    }
 
 
 ### Local 
