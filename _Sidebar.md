@@ -21,7 +21,7 @@
 * [Context](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Context)
 * [Scope](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Scope)
 * [Closures](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Closures)
-* [Hoisting](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Closures)
+* [Hoisting](https://github.com/Shakirahadjih/Project-Tech/wiki/Front-end:-Hoisting)
 
 ## Server-side
 
