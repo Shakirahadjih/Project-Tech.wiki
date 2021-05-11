@@ -1,5 +1,3 @@
-# JS concept of Scope
-
 Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je programma. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code bepaalt of deze toegankelijk zijn voor javascript. Dat is positief, anders zou onze code vervuilt worden met variabelen.
 
 De twee soorten scope zijn:
@@ -59,7 +57,7 @@ Variables declared within a JavaScript function, become LOCAL to the function. V
 excevution 
 
 
-### Bronnen
+## Bronnen
 
 Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
 
