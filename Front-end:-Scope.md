@@ -9,10 +9,12 @@ De twee soorten scope zijn:
 
 ### Global 
 
-Je begint met het creëren van een globale variabel
+Je begint met het creëren van een globale variabel.
 
     // Initialize a global variable
     var creature = "wolf";
+
+Deze kan je vervolgens makkelijk loggen nadat je hem hebt gedeclareerd.  
 
     // Initialize a global variable
     var species = "human";
@@ -28,15 +30,6 @@ Je begint met het creëren van een globale variabel
     transform();
     console.log(species);
 
-
-
-***
-
-
-    Output
-    human
-    werewolf
-    human
 
 Het voorbeeld hierboven is _function-scoped_, dit is de meest voorkomende variabel
 
