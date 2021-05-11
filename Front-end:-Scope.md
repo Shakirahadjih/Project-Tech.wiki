@@ -11,32 +11,53 @@ De twee soorten scope zijn:
 
 Je begint met het creëren van een globale variabel.
 
-    // Initialize a global variable
-    var creature = "wolf";
 
-Deze kan je vervolgens makkelijk loggen nadat je hem hebt gedeclareerd.  
+### Local 
 
-    // Initialize a global variable
-    var species = "human";
-    function transform() {
+Variables declared within a JavaScript function, become LOCAL to the function. Variabels die je binnen een function declared, zijn local scopes. Dit betekent ook dat de variabelen alleen maar vanuit de function bereikbaar zijn.
 
-    // Initialize a local, function-scoped variable
-    var species = "werewolf";
-    console.log(species);
-    }
+    function myFunction() {
+      var carName = "Volvo";
 
-    // Log the global and local variable
-    console.log(species);
-    transform();
-    console.log(species);
+### Block
 
+
+
+### Function scope
 
 Het voorbeeld hierboven is _function-scoped_, dit is de meest voorkomende variabel
 
-## Local
+### Module scope
+
+
+
+
+### Scopes can be nested
+
+
+
+
+### Global scope
+
+
+
+
+### Lexical scope
+
+
+
+
+### Global  Variables isolation
+
+
+
 
 ### Bronnen
 
 Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
 
 Scope in JavaScript Explained in 5 Minutes. (2018, January 15). [Video]. YouTube. https://www.youtube.com/watch?v=gNhdufVqXeE
+
+JavaScript Scope. (n.d.). W3schools. Retrieved May 11, 2021, from https://www.w3schools.com/js/js_scope.asp
+
+Pavlutin, D. (2020, April 24). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/#7-lexical-scope
