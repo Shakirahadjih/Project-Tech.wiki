@@ -4,19 +4,7 @@ Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je progra
 
 De meest voorkomende variabel is _function-scoped._ 
 
-`// Initialize a global variable`
-`var species = "human";`
 
-`function transform() {`
-  `// Initialize a local, function-scoped variable`
-  `var species = "werewolf";`
-  `console.log(species);`
-`}`
-
-`// Log the global and local variable`
-`console.log(species);`
-`transform();`
-`console.log(species);`
 
 
 
