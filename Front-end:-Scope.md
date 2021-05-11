@@ -1,1 +1,22 @@
-Front-end: Scope
+# JS concept of Scope
+
+Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je programma. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code bepaalt of deze toegankelijk zijn voor javascript. Dat is positief, anders zou onze code vervuilt worden met variabelen.
+
+De meest voorkomende variabel is _function-scoped._ 
+
+// Initialize a global variable
+var species = "human";
+
+function transform() {
+  // Initialize a local, function-scoped variable
+  var species = "werewolf";
+  console.log(species);
+}
+
+// Log the global and local variable
+console.log(species);
+transform();
+console.log(species);
+
+
+Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
