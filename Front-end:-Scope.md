@@ -28,7 +28,12 @@ Je begint met het creëren van een globale variabel
     transform();
     console.log(species);
 
-    _Output_
+
+
+***
+
+
+    Output
     human
     werewolf
     human
