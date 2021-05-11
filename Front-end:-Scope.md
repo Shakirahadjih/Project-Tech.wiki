@@ -56,7 +56,7 @@ Variables declared within a JavaScript function, become LOCAL to the function. V
 
 ### Global  Variables isolation
 
-
+excevution 
 
 
 ### Bronnen
