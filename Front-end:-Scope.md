@@ -6,8 +6,8 @@ De meest voorkomende variabel is _function-scoped._
 
     // Initialize a global variable
     var species = "human";
-
     function transform() {
+
     // Initialize a local, function-scoped variable
     var species = "werewolf";
     console.log(species);
@@ -18,4 +18,9 @@ De meest voorkomende variabel is _function-scoped._
     transform();
     console.log(species);
 
+
+### Bronnen
+
 Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
+
+Scope in JavaScript Explained in 5 Minutes. (2018, January 15). [Video]. YouTube. https://www.youtube.com/watch?v=gNhdufVqXeE
