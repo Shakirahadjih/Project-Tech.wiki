@@ -1,5 +1,3 @@
-# JS concept of Context
-
 Context is de waarde van het `this` keyword. Dit woord verwijst naar de code waar het op dat moment naar verwijst. 
 
 > De waarde van `this` ligt aan het object waar de function runt. Daarom heeft het woord verschillende waardes afhankelijk waar het woord in gebruik is.
@@ -15,7 +13,7 @@ Scope gaat om de var en functions. Dit kan binnen een function zijn, of er buite
 
 Wanneer je binnen een function `this.accountNumber` schrijft, verwijs je naar de “accountNumber”, deze behoort tot het object van de function. 
 
-### Bronnen
+## Bronnen
 
 What is the difference between scope and context in JavaScript. (2021, February 10). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
 
