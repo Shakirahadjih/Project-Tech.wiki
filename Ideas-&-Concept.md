@@ -1,15 +1,13 @@
-Voor project tech moet ik een matching applicatie bouwen. De hoofd interacties van de gebruiker zullen zijn: liking, filtering en chatting.
+Voor project tech moet ik een matching applicatie bouwen. De hoofd interactie van de gebruiker zal zijn: filtering.
 
 ## What's the target audience going to be?
-De matching application zal gebouwd worden voor mensen die houden van extreme sporten.  Dit zijn mensen van alle leeftijden en alle geslachten.
+De matching application zal gebouwd worden voor mensen die houden van boardsporten.  Dit zijn sportieve mensen van alle leeftijden en alle geslachten. Dit is vaak wel een specifiek soort mensen.
 
 ## What's the look and feel of the application?
-Ik wil dat de applicatie erg duidelijk en simpel is. De gebruiker moet snel kunnen bepalen of diegene meer of minder wil zien van iemand zijn profiel (progressive disclosure). 
+Ik wil dat de applicatie erg duidelijk en simpel is. De gebruiker moet snel bepaalde keuzes kunnen toepassen.
 
 ## What are the main user interactions?
-Liken
-Swipen
 Filteren
+Sorteren
 Zoeken
-Chatten
-Profiel instellen
+(Liken)
