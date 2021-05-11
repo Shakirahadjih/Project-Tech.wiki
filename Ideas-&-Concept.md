@@ -1,12 +1,12 @@
 Voor project tech moet ik een matching applicatie bouwen. De hoofd interactie van de gebruiker zal zijn: filtering.
 
-## What's the target audience going to be?
+### What's the target audience going to be?
 De matching application zal gebouwd worden voor mensen die houden van boardsporten.  Dit zijn sportieve mensen van alle leeftijden en alle geslachten. Dit is vaak wel een specifiek soort mensen.
 
-## What's the look and feel of the application?
+### What's the look and feel of the application?
 Ik wil dat de applicatie erg duidelijk en simpel is. De gebruiker moet snel bepaalde keuzes kunnen toepassen.
 
-## What are the main user interactions?
+### What are the main user interactions?
 Filteren
 Sorteren
 Zoeken
