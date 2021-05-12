@@ -1,4 +1,10 @@
+    const myName = 'Shakira'
 
+    function printName() {
+      console.log(myName)
+    }
+
+    printName()
 
 ### Het gebruik van closures
 
