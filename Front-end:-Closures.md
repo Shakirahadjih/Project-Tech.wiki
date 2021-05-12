@@ -1,4 +1,4 @@
-   ```js   
+```js   
     const myName = 'Shakira'
 
     function printName() {
@@ -6,6 +6,7 @@
     }
 
     printName()
+ ```
 
 ### Het gebruik van closures
 
