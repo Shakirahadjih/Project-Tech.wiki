@@ -1,3 +1,5 @@
+Een closure is een function + de omgeving waarin die function is gecreëerd.
+
 Bij Scope hadden we geconstateerd dat variabels bij een lokale of globale scope kunnen passen. 
 Globale variabelen kunnen lokaal worden gemaakt met closures. 
 
@@ -13,8 +15,11 @@ console.log(myName)
 printName()
  ```
 
+ ```
+Output: Shakira
+ ```
+
 Elke scope heeft toegang tot alles buiten zijn scope. De function printName heeft dus toegang tot alles binnen de file. 
-Wanneer we het bestand veranderen in het volgende:
 
 ```js   
 let myName = 'Shakira'
@@ -32,9 +37,23 @@ printName()
 Output: Joey
  ```
 
+Wanneer we het bestand veranderen in het volgende zal de naam veranderen in Joey. De meest recente waarde van de variabel wordt dus gelezen. 
+
 ### Het gebruik van closures
 
 ### Inner functions
+
+```js   
+function outerFunction(outerVariable) {
+  return function innerFunction(innerVariable) {
+    console.log('Outer Variable: ' + outerVariable)
+    console.log('Inner Variable: ' + innerVariable)
+  }
+}
+
+const newFunction = outerFunction('outside')
+newFunction('inside')
+ ```
 
 ### Outer functions 
 
