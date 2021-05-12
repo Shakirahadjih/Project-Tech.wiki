@@ -42,7 +42,7 @@ Wanneer we het bestand veranderen in het volgende zal de naam veranderen in Joey
 ### Het gebruik van closures
 
 Closures worden dus gecreëerd wanneer er een function wordt gecreëerd. 
-Closures allow event handlers, callbacks to capture variables. With closures kunnen event handlers en callbacks variabelen vast leggen. Ze worden gebruikt bij functional programming.
+Met closures kunnen event handlers en callbacks variabelen vast leggen. Ze worden gebruikt bij functional programming.
 
 ### Inner functions
 
