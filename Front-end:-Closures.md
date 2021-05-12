@@ -1,11 +1,11 @@
 ```js   
-    const myName = 'Shakira'
+const myName = 'Shakira'
 
-    function printName() {
-      console.log(myName)
-    }
+function printName() {
+console.log(myName)
+}
 
-    printName()
+printName()
  ```
 
 ### Het gebruik van closures
