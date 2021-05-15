@@ -57,12 +57,12 @@ function outerFunction(outerVariable) {
 }
  ```
 
+Wanneer je vervolgens onderstaande code runt, zal je een error krijgen. outerVariable is alleen maar beschikbaar in de function outerFunction. Wanneer de code klaar is met uitvoeren, is de outerVariable niet langer meer bereikbaar.
+
 ```js
 const newFunction = outerFunction('outside')
 console.log('outer.Variable')
  ```
-
-Wanneer je vervolgens deze code runt, zal je een error krijgen. outerVariable is alleen maar beschikbaar in de function outerFunction. Wanneer de code klaar is met uitvoeren, is de outerVariable niet langer meer bereikbaar.
 
 ```js
 const newFunction = outerFunction('outside')
