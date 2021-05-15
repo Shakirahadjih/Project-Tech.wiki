@@ -69,7 +69,7 @@ const newFunction = outerFunction('outside')
 newFunction('inner')
  ```
 
-Alles binnen een scope heeft dus toegang tot alles buiten een scope. Wanneer je een function binnen een andere function gedefinieerd, heeft de inner funtion toegang tot de variables en scope van de outer function. Ook wanneer deze outer function klaar is met uitvoeren en niet langer meer beschikbaar is buiten die function.
+Alles binnen een scope heeft dus toegang tot alles buiten een scope. Wanneer je een function binnen een andere function hebt gedefinieerd, heeft de inner funtion toegang tot de variables en scope van de outer function. Ook wanneer deze outer function klaar is met uitvoeren en niet langer meer beschikbaar is buiten die function.
 
 ## Bronnen
 
