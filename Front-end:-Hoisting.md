@@ -42,10 +42,6 @@ var doesThisWork; // declaration
 function = (); //initialization
 ```
 
-### Best practices
-
-Het is een goed idee om altijd eerst een declaration te schrijven voordat je een variabele of functie gebruikt. Zet deze vervolgens gezamenlijk boven de scope waarop ze van toepassing zijn. Het is veel makkelijker om te zien welke variabelen in een bepaald bereik worden gebruikt en gemakkelijker om een declaration te vinden wanneer je ernaar zoekt.
-
 ### Let
 
 ``` js
@@ -55,6 +51,10 @@ let counter = 1;
 
 ### Const
 ### Let vs const
+
+### Best practices
+
+Het is een goed idee om altijd eerst een declaration te schrijven voordat je een variabele of functie gebruikt. Zet deze vervolgens gezamenlijk boven de scope waarop ze van toepassing zijn. Het is veel makkelijker om te zien welke variabelen in een bepaald bereik worden gebruikt en gemakkelijker om een declaration te vinden wanneer je ernaar zoekt.
 
 ### Bronnen
 
