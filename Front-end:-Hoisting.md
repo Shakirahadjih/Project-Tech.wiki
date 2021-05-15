@@ -42,15 +42,39 @@ var doesThisWork; // declaration
 function = (); //initialization
 ```
 
-### Let
+### Let & Const
+
+Hier wordt de `counter` declared met het `let` keyword. JS geeft vervolgens een foutmelding:
 
 ``` js
 console.log(counter);
 let counter = 1;
+
+"ReferenceError: Cannot access 'counter' before initialization"
 ```
 
-### Const
-### Let vs const
+Achter de schermen tilt de JS de declarations van variabelen op die het let-keyword gebruiken. Het initialiseert deze variabelen echter niet. Als je een variabele opent die niet bestaat, geeft JS een andere foutmelding aan:
+
+``` js
+console.log(alien);
+let counter = 1;
+
+"ReferenceError: alien is not defined
+```
+
+Dus:
+* Variabelen die met `var` worden gedeclareerd, zijn toegankelijk in de gehele scope (groter bereik). Je kunt ze openen voordat ze worden aangegeven. 
+* `Let` gedraagt zich anders. Je hebt er pas toegang toe nadat het is gedeclareerd. Tot die tijd wordt aangenomen dat de variabele zich in de 'Temporal Dead Zone' bevindt. Hierboven bevindt de variabele zich een zone waarvan het openen resulteert in een referentiefout.
+* Const gedraagt zich vergelijkbaar aan `let`; const kan niet worden gebruikt voordat het is declared. Het verschil is dat zodra een variabele, een waarde heeft gekregen, je deze niet opnieuw kan toewijzen.
+
+``` js
+var foo = 42;
+console.log(window.foo) //42
+
+
+let foo = 42;
+console.log(window.foo) //undefined
+```
 
 ### Best practices
 
@@ -61,3 +85,5 @@ Het is een goed idee om altijd eerst een declaration te schrijven voordat je een
 Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, January 29). [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
 
 Ruzicka, V. (2018, February 9). Javascript hoisting, var, let and const variables. Vojtech Ruzicka’s Programming Blog. https://www.vojtechruzicka.com/javascript-hoisting-var-let-const-variables/
+
+JavaScript Hoisting Explained By Examples. (2020, April 30). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/
