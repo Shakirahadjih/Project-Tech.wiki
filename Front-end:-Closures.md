@@ -78,3 +78,5 @@ Elliott, E. (2020, August 26). Master the JavaScript Interview: What is a Closur
 Pavlutin, D. (2021, March 25). A Simple Explanation of JavaScript Closures. Dmitri Pavlutin Blog. https://dmitripavlutin.com/simple-explanation-of-javascript-closures/
 
 Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=3a0I8ICR1Vg
+
+Closures - JavaScript | MDN. (2021, April 27). Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
