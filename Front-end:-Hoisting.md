@@ -33,7 +33,8 @@ _Let op!_ Alleen variable en function declarations worden gehoist. Opdrachten ni
 `notHoisted = "I'm not hoisted";` 
 Onderstaande code werkt dus niet.
 
+``` js
 var doesThisWork = function () {
    console.log("No, it's not hoisted");
 }
-
+```
