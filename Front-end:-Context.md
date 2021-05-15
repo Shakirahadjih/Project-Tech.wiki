@@ -19,4 +19,6 @@ What is the difference between scope and context in JavaScript. (2021, February 
 
 Gupta, D. (2019, December 26). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Medium. https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
 Understand the context in javascript. (2020, July 23). [Video]. YouTube. https://www.youtube.com/watch?v=_JMXlGt3OSo
