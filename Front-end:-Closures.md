@@ -44,9 +44,7 @@ Wanneer we het bestand veranderen in het volgende zal de naam veranderen in Joey
 Closures worden dus gecreëerd wanneer er een function wordt gecreëerd. 
 Met closures kunnen event handlers en callbacks variabelen vast leggen. Ze worden gebruikt bij functional programming.
 
-### Inner functions
-
-De reden dat we binnen deze function tot outerVariable kunnen komen is te danken aan closures.
+### Inner & Outer functions
 
 ```js   
 function outerFunction(outerVariable) {
@@ -64,12 +62,14 @@ const newFunction = outerFunction('outside')
 console.log('outer.Variable')
  ```
 
+De reden dat we binnen deze function tot outerVariable kunnen komen is te danken aan closures. De innerFunction onthoud de outerVariable. Daarom krijg je met onderstaande code de output die je zou verwachten. 
+
 ```js
 const newFunction = outerFunction('outside')
-newFunction('inside')
+newFunction('inner')
  ```
 
-### Outer functions 
+Alles binnen een scope heeft dus toegang tot alles buiten een scope. Wanneer je een function binnen een andere function gedefinieerd, heeft de inner funtion toegang tot de variables en scope van de outer function. Ook wanneer deze outer function klaar is met uitvoeren en niet langer meer beschikbaar is buiten die function.
 
 ## Bronnen
 
