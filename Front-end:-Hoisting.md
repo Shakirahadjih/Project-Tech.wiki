@@ -38,3 +38,7 @@ var doesThisWork = function () {
    console.log("No, it's not hoisted");
 }
 ```
+
+### Bronnen
+
+Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, January 29). [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
