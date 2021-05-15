@@ -46,6 +46,8 @@ Met closures kunnen event handlers en callbacks variabelen vast leggen. Ze worde
 
 ### Inner functions
 
+De reden dat we binnen deze function tot outerVariable kunnen komen is te danken aan closures.
+
 ```js   
 function outerFunction(outerVariable) {
   return function innerFunction(innerVariable) {
@@ -53,7 +55,16 @@ function outerFunction(outerVariable) {
     console.log('Inner Variable: ' + innerVariable)
   }
 }
+ ```
 
+```js
+const newFunction = outerFunction('outside')
+console.log('outer.Variable')
+ ```
+
+Wanneer je vervolgens deze code runt, zal je een error krijgen. outerVariable is alleen maar beschikbaar in de function outerFunction. Wanneer de code klaar is met uitvoeren, is de outerVariable niet langer meer bereikbaar.
+
+```js
 const newFunction = outerFunction('outside')
 newFunction('inside')
  ```
