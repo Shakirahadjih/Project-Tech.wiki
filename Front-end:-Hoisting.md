@@ -37,8 +37,27 @@ Onderstaande code werkt dus niet.
 var doesThisWork = function () {
    console.log("No, it's not hoisted");
 }
+
+var doesThisWork; // declaration
+function = (); //initialization
 ```
+
+### Best practices
+
+Het is een goed idee om altijd eerst een declaration te schrijven voordat je een variabele of functie gebruikt. Zet deze vervolgens gezamenlijk boven de scope waarop ze van toepassing zijn. Het is veel makkelijker om te zien welke variabelen in een bepaald bereik worden gebruikt en gemakkelijker om een declaration te vinden wanneer je ernaar zoekt.
+
+### Let
+
+``` js
+console.log(counter);
+let counter = 1;
+```
+
+### Const
+### Let vs const
 
 ### Bronnen
 
 Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, January 29). [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
+
+Ruzicka, V. (2018, February 9). Javascript hoisting, var, let and const variables. Vojtech Ruzicka’s Programming Blog. https://www.vojtechruzicka.com/javascript-hoisting-var-let-const-variables/
