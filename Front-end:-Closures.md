@@ -73,4 +73,8 @@ Alles binnen een scope heeft dus toegang tot alles buiten een scope. Wanneer je 
 
 ## Bronnen
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+Elliott, E. (2020, August 26). Master the JavaScript Interview: What is a Closure? Medium. https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
+
+Pavlutin, D. (2021, March 25). A Simple Explanation of JavaScript Closures. Dmitri Pavlutin Blog. https://dmitripavlutin.com/simple-explanation-of-javascript-closures/
+
+Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=3a0I8ICR1Vg
