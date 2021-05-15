@@ -7,3 +7,33 @@ function issaFunc () {
 
 issaFunc();
 ```
+
+Dit voorbeeld werkt zoals we zouden verwachten; we hebben een function die we vervolgens aanroepen. Maar wanneer we de code omdraaien, zoals in het voorbeeld, werkt de code en krijgen we dus dezelfde output. Dit is hoisting.
+
+``` js
+issaFunc();
+
+function issaFunc () {
+  console.log('I'm a function');
+}
+```
+
+In JS zijn variable en function declarations hoisted naar de top van hun scope. Daarom hebben we toegang tot issaFunc voordat het geschreven is in onze code.  
+Hoisting betekend niet dat je variable en function declarations naar de bovenkant van de scope wordt getild. 
+
+### Execution Context
+
+Bij Scope hebben we geleerd dat functions nieuwe execution contexts creëert. Deze execution context kunnen we opsplitsen in twee fasen:
+1. Compile phase
+2. Execution phase
+
+Om te begrijpen wat er gebeurt tijdens hoisting moeten we kijken naar de compile phase. Tijdens deze fase zal JS door je function lopen en al je variable en function declarations onthouden. Wanneer deze fase klaar is zal de execution phase beginnen, dit is waarom je toegang hebt tot je variable en function declarations wanneer je code wordt gerund. Zelfs wanneer je ze probeert te bereiken voordat je ze schrijft, zoals in het voorbeeld hierboven. 
+
+_Let op!_ Alleen variable en function declarations worden gehoist. Opdrachten niet. 
+`notHoisted = "I'm not hoisted";` 
+Onderstaande code werkt dus niet.
+
+var doesThisWork = function () {
+   console.log("No, it's not hoisted");
+}
+
