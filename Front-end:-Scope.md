@@ -9,19 +9,23 @@ Binnen scopes heb je twee soorten variabelen:
 
 Je begint met het creëren van een globale variabel. Dit is dus een variabele buiten een function. Deze globale scope is te bereiken voor alle scripts en functions. 
 
-    var carName = "Volvo";
-    function myFunction() {
+```js
+var carName = "Volvo";
+function myFunction() {
 
-      // code here can also use carName 
+// code here can also use carName 
 
-    }
+}
+```
 
 ### Local 
 
 Variables declared within a JavaScript function, become LOCAL to the function. Variabels die je binnen een function declared, zijn local scopes. Dit betekent ook dat de variabelen alleen maar vanuit de function bereikbaar zijn.
 
-    function myFunction() {
-      var carName = "Volvo";
+```ja
+function myFunction() {
+  var carName = "Volvo";
+```
 
 ## Verschillende types scope
 
