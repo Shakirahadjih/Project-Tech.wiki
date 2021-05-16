@@ -1,23 +1,27 @@
 ## What is Progressive Enhancement?
 Focus on the content.
-Progressive enhancement is a strategy in web design that puts emphasis on web content first. Progressive Enhancement is a powerful methodology that allows Web developers to concentrate on building the best possible websites while balancing the issues inherent in those websites being accessed by multiple unknown user-agents. Progressive Enhancement (PE) is the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience.
+***
+
+Progressive Enhancement is een werkwijze in webdesign die eerst de nadruk legt op webcontent. Het houdt in om te beginnen met een rotsvaste basis en er vervolgens verbeteringen aan toe te voegen als je weet dat bepaalde gebruikers de verbeterde ervaring aankunnen. 
 
 ![](https://alistapart.com/wp-content/uploads/2012/07/m-m.jpg?w=960)
 
-Het is dus de bedoeling dat je essentiële content bij zoveel mogelijk gebruikers kan krijgen, terwijl je de optimale ux creëert voor gebruikers met de browsers die op required code runnen.
+Het is dus de bedoeling dat je essentiële content bij zoveel mogelijk gebruikers kan krijgen, terwijl je de optimale ux creëert voor gebruikers met de browsers die op required code runnen. Je krijgt namelijk veel gebruikers op je website, en niet elke gebruiker heeft dezelfde ondersteuning.
 
-## Voordelen:
+### Voordelen:
 “Release early, release often.” 
 - Je gebruikt alleen de standaard basic web technologisch, je zal dus altijd een sterke foundation hebben om op terug te vallen.
 - Easy to maintain; je focus kan op complexere taken liggen zonder je zorgen te maken over de foundation
-- Gebruikers kunnen hebben toegang tot wat beschikbaar en is.
+- Gebruikers hebben toegang tot wat er beschikbaar is.
 
-## How do you use it?
-Verdeel in lagen
+### Hoe ga je te werk?
+Het is eigenlijk vrij simpel. Je verdeelt de code die je moet schrijven in 3 lagen:
 
 1. HTML
 2. CSS
 3. JS
+
+De kunst is vervolgens om de app te laten werken zonder javascript.
 
 ![](https://aaronwhitman.com/wp-content/uploads/2010/02/layers_of_a_progressively_enhanced_website.001.001.png)
 
