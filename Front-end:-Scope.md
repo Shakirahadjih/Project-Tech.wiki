@@ -124,8 +124,6 @@ function grandfather() {
 }
 ```
 
-The thing you will notice about lexical scope is that it works forward, meaning name can be accessed by its children's execution contexts. But it doesn't work backward to its parents, meaning that the variable likes cannot be accessed by its parents. This also tells us that variables having the same name in different execution contexts gain precedence from top to bottom of the execution stack. A variable, having a name similar to another variable, in the innermost function (topmost context of the execution stack) will have higher precedence.
-
 Lexical scope werkt dus vooruit, wat betekent dat `name` toegankelijk is voor het kind. `Likes` is dus niet toegankelijk voor zijn ouders.  
 Variabelen met dezelfde naam krijgen dus voorrang van boven naar beneden. 
 
@@ -138,5 +136,7 @@ Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in 
 JavaScript Scope. (n.d.). W3schools. Retrieved May 11, 2021, from https://www.w3schools.com/js/js_scope.asp
 
 Pavlutin, D. (2020, April 24). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/#7-lexical-scope
+
+Salcescu, C. (2020, April 30). An introduction to scope in JavaScript. FreeCodeCamp.Org. https://www.freecodecamp.org/news/an-introduction-to-scope-in-javascript-cbd957022652/
 
 Scope in JavaScript Explained in 5 Minutes. (2018, January 15). [Video]. YouTube. https://www.youtube.com/watch?v=gNhdufVqXeE
