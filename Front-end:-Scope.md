@@ -40,8 +40,11 @@ function myFunction() {
 
 > Global scope leeft zolang je code leeft. Local Scope leeft todat je functions uitgevoerd worden.
 
-
 ### Module scope
+
+Vóór modules was een variabele die buiten een functie werd gedeclareerd, een globale variabele. In modules is een variabele die buiten een functie is gedeclareerd niet beschikbaar voor andere modules, tenzij deze expliciet wordt geëxporteerd.
+
+Door `export` en `import` te gebruiken wordt een functie of object uit andere modules beschikbaar voor de huidige module.
 
 ### Block
 
@@ -76,10 +79,8 @@ console.log(name); // logs 'Shakira'
 console.log(likes); // Uncaught ReferenceError: likes is not defined
 console.log(skills); // Uncaught ReferenceError: skills is not defined
 ```
-
 ### Scopes can be nested
 ### Lexical scope
-
 
 ## Bronnen
 
