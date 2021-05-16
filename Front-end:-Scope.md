@@ -5,6 +5,17 @@ Binnen scopes heb je twee soorten variabelen:
 * _Global variables_ waarvan de waarde buiten een blok is aangegeven. Dit betekent dus dat je deze variable kunt gebruiken vanuit elke scope.
 * _Local variables_ waarvan de waarde binnen een blok is aangegeven. Dit is dus een variable binnen de scope.
 
+## Verschillende types scope
+
+Er zijn meerdere soorten scopes:
+
+* Global scope
+* Local/ Function scope
+* Module scope
+* Block scope
+* Nested scope
+* Lexical scope
+
 ### Global 
 
 Je begint met het creëren van een globale variabel. Dit is dus een variabele buiten een function. Deze globale scope is te bereiken voor alle scripts en functions. 
@@ -22,51 +33,15 @@ function myFunction() {
 
 Variables declared within a JavaScript function, become LOCAL to the function. Variabels die je binnen een function declared, zijn local scopes. Dit betekent ook dat de variabelen alleen maar vanuit de function bereikbaar zijn.
 
-```ja
+```js
 function myFunction() {
   var carName = "Volvo";
 ```
 
-## Verschillende types scope
-
-Er zijn meerdere soorten scopes:
-
-* Global scope
-* Function scope)
-* Module scope
-* Block scope
-* Module scope
-* Nested scope
-* Lexical scope
-
-### Block
-
-
-
-### Function scope
-
- dit is de meest voorkomende variabel
-
 ### Module scope
-
-
-
-
+### Block
 ### Scopes can be nested
-
-
-
-
-### Global scope
-
-
-
-
 ### Lexical scope
-
-
-
-
 
 
 ## Bronnen
