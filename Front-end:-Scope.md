@@ -80,7 +80,54 @@ console.log(likes); // Uncaught ReferenceError: likes is not defined
 console.log(skills); // Uncaught ReferenceError: skills is not defined
 ```
 ### Scopes can be nested
-### Lexical scope
+
+Binnen een scope kan zich nog een andere scope bevinden. Hieronder is binnen de function run() (outer scope), een andere scope gecreëerd door `if` (inner scope).
+
+```js
+function run() {
+  // "run" function scope
+  const message = 'Run, Forrest, Run!';
+
+  if (true) {
+    // "if" code block scope
+    const friend = 'Bubba';
+    console.log(message); // 'Run, Forrest, Run!'
+  }
+
+  console.log(friend); // throws ReferenceError
+}
+
+run();
+```
+
+> De binnenste scope kan bij de variabelen van zijn buitenste scope.
+
+### Lexical scope/ Static Scope
+
+Lexical Scope betekent dat in een geneste groep functions de innerlijke functions toegang hebben tot de variabelen van hun bovenliggende scope. Dit betekent dat de child functions "lexical" gebonden zijn aan de _execution context_ van hun parent. 
+
+Lexical scope is het vermogen van de inner functie om toegang te krijgen tot de outer scope waarin deze is gedefinieerd.
+
+```js
+function grandfather() {
+    var name = 'Shakira';
+    // likes is not accessible here
+    function parent() {
+        // name is accessible here
+        // likes is not accessible here
+        function child() {
+            // Innermost level of the scope chain
+            // name is also accessible here
+            var likes = 'Coding';
+        }
+    }
+}
+```
+
+The thing you will notice about lexical scope is that it works forward, meaning name can be accessed by its children's execution contexts. But it doesn't work backward to its parents, meaning that the variable likes cannot be accessed by its parents. This also tells us that variables having the same name in different execution contexts gain precedence from top to bottom of the execution stack. A variable, having a name similar to another variable, in the innermost function (topmost context of the execution stack) will have higher precedence.
+
+Lexical scope werkt dus vooruit, wat betekent dat `name` toegankelijk is voor het kind. `Likes` is dus niet toegankelijk voor zijn ouders.  
+Variabelen met dezelfde naam krijgen dus voorrang van boven naar beneden. 
 
 ## Bronnen
 
