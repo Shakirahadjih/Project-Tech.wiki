@@ -79,11 +79,11 @@ const foo = 42;
 console.log(window.foo) //undefined
 ```
 
-### Best practices
+## Best practices
 
 Het is een goed idee om altijd eerst een declaration te schrijven voordat je een variabele of functie gebruikt. Zet deze vervolgens gezamenlijk boven de scope waarop ze van toepassing zijn. Het is veel makkelijker om te zien welke variabelen in een bepaald bereik worden gebruikt en gemakkelijker om een declaration te vinden wanneer je ernaar zoekt.
 
-### Bronnen
+## Bronnen
 
 Hoisting in JavaScript Explained in (About) 5 Minutes. (2018, January 29). [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
 
