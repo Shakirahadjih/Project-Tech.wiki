@@ -1,9 +1,9 @@
-Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je programma. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code bepaalt of deze toegankelijk zijn voor javascript. Dat is positief, anders zou onze code vervuilt worden met variabelen.
+Met Scope heb je het over variabelen en hoe je die kan bereiken binnen je code. Afhankelijk waar jij bepaalde variabelen schrijft binnen je code wordt bepaalt of deze toegankelijk zijn voor de JS-engine. 
 
-De twee soorten scope zijn:
+Binnen scopes heb je twee soorten variabelen:
 
-* _Global variables_ waarvan de waarde buiten een blok is aangegeven
-* _Local variables_ waarvan de waarde binnen een blok is aangegeven
+* _Global variables_ waarvan de waarde buiten een blok is aangegeven. Dit betekent dus dat je deze variable kunt gebruiken vanuit elke scope.
+* _Local variables_ waarvan de waarde binnen een blok is aangegeven. Dit is dus een variable binnen de scope.
 
 ### Global 
 
@@ -16,13 +16,24 @@ Je begint met het creëren van een globale variabel. Dit is dus een variabele bu
 
     }
 
-
 ### Local 
 
 Variables declared within a JavaScript function, become LOCAL to the function. Variabels die je binnen een function declared, zijn local scopes. Dit betekent ook dat de variabelen alleen maar vanuit de function bereikbaar zijn.
 
     function myFunction() {
       var carName = "Volvo";
+
+## Verschillende types scope
+
+Er zijn meerdere soorten scopes:
+
+* Global scope
+* Function scope)
+* Module scope
+* Block scope
+* Module scope
+* Nested scope
+* Lexical scope
 
 ### Block
 
@@ -52,9 +63,6 @@ Variables declared within a JavaScript function, become LOCAL to the function. V
 
 
 
-### Global  Variables isolation
-
-excevution 
 
 
 ## Bronnen
