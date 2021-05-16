@@ -38,8 +38,43 @@ function myFunction() {
   var carName = "Volvo";
 ```
 
+> Global scope leeft zolang je code leeft. Local Scope leeft todat je functions uitgevoerd worden.
+
+
 ### Module scope
+
 ### Block
+
+Block statements zoals `if` creëren geen nieuwe scope. 
+
+```js
+if (true) {
+    // this 'if' conditional block doesn't create a new scope
+    var name = 'Shakira'; // name is still in the global scope
+}
+
+console.log(name); // logs 'Shakira'
+```
+
+`let` en `const` kunnen worden gebruikt ipv `var`. In tegenstelling tot `var`, ondersteunen `let` en `const` de declaration van een local scope in block statements.
+
+```js
+if (true) {
+    // this 'if' conditional block doesn't create a scope
+
+    // name is in the global scope because of the 'var' keyword
+    var name = 'Hammad';
+    // likes is in the local scope because of the 'let' keyword
+    let likes = 'Coding';
+    // skills is in the local scope because of the 'const' keyword
+    const skills = 'JavaScript and PHP';
+}
+
+console.log(name); // logs 'Hammad'
+console.log(likes); // Uncaught ReferenceError: likes is not defined
+console.log(skills); // Uncaught ReferenceError: skills is not defined
+```
+
 ### Scopes can be nested
 ### Lexical scope
 
