@@ -4,7 +4,7 @@ Focus on the content.
 
 Progressive Enhancement is een werkwijze in webdesign die eerst de nadruk legt op webcontent. Het houdt in om te beginnen met een rotsvaste basis en er vervolgens verbeteringen aan toe te voegen als je weet dat bepaalde gebruikers de verbeterde ervaring aankunnen. 
 
-![](https://alistapart.com/wp-content/uploads/2012/07/m-m.jpg?w=960)
+![](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_css.png?format=jpg&quality=90&v=1487158596)
 
 Het is dus de bedoeling dat je essentiële content bij zoveel mogelijk gebruikers kan krijgen, terwijl je de optimale ux creëert voor gebruikers met de browsers die op required code runnen. Je krijgt namelijk veel gebruikers op je website, en niet elke gebruiker heeft dezelfde ondersteuning.
 
