@@ -56,21 +56,23 @@ if (true) {
 console.log(name); // logs 'Shakira'
 ```
 
-`let` en `const` kunnen worden gebruikt ipv `var`. In tegenstelling tot `var`, ondersteunen `let` en `const` de declaration van een local scope in block statements.
+`let` en `const` zijn block scoped en kunnen worden gebruikt ipv `var`. In tegenstelling tot `var`, kun je met `let` en `const` declareren in een local scope in block statements. `var` kan je dus binnen block scopes declaren en buiten de scope gebruiken, `let` en `const` niet.
+Het `if` block is dus de scope.
 
 ```js
 if (true) {
     // this 'if' conditional block doesn't create a scope
 
     // name is in the global scope because of the 'var' keyword
-    var name = 'Hammad';
+    var name = 'Shakira';
     // likes is in the local scope because of the 'let' keyword
     let likes = 'Coding';
+    console.log(likes); // wanneer je binnen het statement de message logt, dus binnen de scope, werkt het wel.
     // skills is in the local scope because of the 'const' keyword
     const skills = 'JavaScript and PHP';
 }
 
-console.log(name); // logs 'Hammad'
+console.log(name); // logs 'Shakira'
 console.log(likes); // Uncaught ReferenceError: likes is not defined
 console.log(skills); // Uncaught ReferenceError: skills is not defined
 ```
